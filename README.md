@@ -61,16 +61,16 @@ The prototype provides an easy-to-use **Streamlit UI** for uploading, processing
 
 1. Clone or download the repository:
 git clone https://github.com/yourusername/multimodal-rag.git
-cd multimodal-rag
+ - cd multimodal-rag
 
-2. Create and activate a Python virtual environment:
-python -m venv multimodal_rag_env
+3. Create and activate a Python virtual environment:
+ - python -m venv multimodal_rag_env
 
 On Windows
-multimodal_rag_env\Scripts\activate
+ - multimodal_rag_env\Scripts\activate
 
 On macOS/Linux
-source multimodal_rag_env/bin/activate
+ - source multimodal_rag_env/bin/activate
 
 3. Install the Python dependencies:
 pip install -r requirements.txt
@@ -100,7 +100,7 @@ pip install -r requirements.txt
 - **No knowledge graph integration:** Retrieval is purely embedding-based without graph-enhanced reasoning.
 - **Smaller quantized LLMs:** Uses lightweight local LLMs rather than large, state-of-the-art models.
 - **Limited file format support:** Only PDF, DOCX, images (PNG/JPG/JPEG), and select audio formats supported currently.
-- **Basic UI:** The interface is functional but lacks advanced user experience enhancements and mobile support.
+- **Basic UI:** The interface is functional but lacks advanced user experience enhancements.
 
 ---
 
@@ -109,7 +109,6 @@ pip install -r requirements.txt
 - **Knowledge Graph Integration:** Enhance retrieval through semantic graphs for richer and more explainable context.
 - **Session Memory:** Implement conversational states to enable multi-turn interactive queries.
 - **Support for Larger LLMs:** Incorporate more powerful and efficient language models for improved answer quality.
-- **Enhanced User Interface:** UI improvements including better visualization, mobile responsiveness, and user customization.
 - **Scalable Data Ingestion:** Enable batch and streaming ingestion for very large multimodal datasets.
 
 ---
