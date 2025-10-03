@@ -60,7 +60,7 @@ The prototype provides an easy-to-use **Streamlit UI** for uploading, processing
 ### Setup Instructions
 
 1. Clone or download the repository:
-git clone https://github.com/yourusername/multimodal-rag.git
+git clone https://github.com/aayan873/multimodal-rag.git
  - cd multimodal-rag
 
 3. Create and activate a Python virtual environment:
